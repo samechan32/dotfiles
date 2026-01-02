@@ -1,9 +1,12 @@
 local options = {
 	number = true,
+	relativenumber = true,
 	clipboard = "unnamed",
 	hlsearch = true,
 	shiftwidth = 4,
 	tabstop = 4,
+	ignorecase = true,
+	smartcase = true,
 	termguicolors = true,
 	winblend = 50,
 	pumblend = 50,
